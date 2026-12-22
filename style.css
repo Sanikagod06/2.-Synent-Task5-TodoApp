@@ -1,0 +1,167 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #eee5d8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.todo-container {
+    width: 100%;
+    max-width: 600px;
+    background: #fffdf9;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(83, 60, 40, 0.13);
+}
+
+h1 {
+    color: #594331;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.todo-container > p {
+    text-align: center;
+    color: #9b8977;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.input-section {
+    display: flex;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 16px;
+    border: 1.5px solid #e4d7c6;
+    border-radius: 12px;
+    font-family: inherit;
+    outline: none;
+    font-size: 13px;
+    background: #faf6f0;
+}
+
+input:focus {
+    border-color: #9b7655;
+}
+
+button {
+    font-family: inherit;
+    padding: 12px 18px;
+    background: #8b6849;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0 15px;
+    flex-wrap: wrap;
+}
+
+.filter-buttons button {
+    flex: 1;
+    background: #eee5d8;
+    color: #654b34;
+    font-size: 12px;
+}
+
+.filter-buttons button:hover {
+    background: #dfcfba;
+}
+
+#taskList {
+    list-style: none;
+    margin-top: 18px;
+}
+
+#taskList li {
+    background: #faf6f0;
+    border: 1px solid #eee4d7;
+    padding: 13px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#taskList li span {
+    flex: 1;
+    min-width: 0;
+    color: #594331;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: #aa9b8a;
+}
+
+#taskList li button {
+    padding: 8px 12px;
+    font-size: 11px;
+}
+
+#taskList li button[style*="243"] {
+    background: #b18a62;
+}
+
+#taskList li .delete-btn {
+    background: #a65e50;
+}
+
+#taskCount {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eee5d8;
+    border-radius: 12px;
+    color: #654b34;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+.clear-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: #a65e50;
+}
+
+#taskList .empty-message {
+    justify-content: center;
+    text-align: center;
+    color: #9b8977;
+    font-size: 13px;
+    padding: 20px;
+    border: 1px dashed #d8c5ae;
+    background: #fffdf9;
+}
